@@ -1,4 +1,4 @@
-import { SpeedInsights } from "@vercel/speed-insights/next"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 import { useState } from "react";
 import {
   ArrowDown,
@@ -224,7 +224,7 @@ function Header() {
       <div className="container nav-container">
         <a href="#home" className="logo" onClick={() => setOpen(false)}>
           <span className="logo-mark">PK</span>
-          <span>Pranay<span className="accent">.</span></span>
+          <span>Pranay<span className="accent">.</span>Kadam</span>
         </a>
 
         <nav className={`nav-links ${open ? "nav-open" : ""}`}>
